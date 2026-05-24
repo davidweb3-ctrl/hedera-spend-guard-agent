@@ -1,0 +1,24 @@
+{
+  "name": "hedera-spend-guard-agent",
+  "version": "0.1.0",
+  "description": "A basic Hedera Agent Kit demo that checks agent payment intent against a human-readable spend policy before execution.",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "demo": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "hedera",
+    "agent",
+    "payment-safety",
+    "spend-guard",
+    "ai-agent"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@hashgraph/hedera-agent-kit": "^4.0.0",
+    "@hiero-ledger/sdk": "^2.81.0"
+  },
+  "devDependencies": {}
+}
