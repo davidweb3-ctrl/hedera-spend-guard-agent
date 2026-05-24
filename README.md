@@ -85,11 +85,13 @@ Only add Hedera testnet credentials if you want to wire the policy gate into a r
 
 - Hedera AI Agent Bounty: https://ai-bounties.hedera.com/
 - Hedera Agent Kit JS: https://github.com/hashgraph/hedera-agent-kit-js
+- Feedback issue: https://github.com/hashgraph/hedera-agent-kit-js/issues/855
+- Public repo: https://github.com/davidweb3-ctrl/hedera-spend-guard-agent
 
 ## Submission Checklist
 
-- [ ] Public GitHub repo.
+- [x] Public GitHub repo.
 - [ ] Demo or social URL.
-- [ ] Hedera Agent Kit feedback issue URL.
+- [x] Hedera Agent Kit feedback issue URL.
 - [ ] Wallet address for payout.
 - [ ] Bounty form submission.
